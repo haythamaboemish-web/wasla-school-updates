@@ -1,27 +1,27 @@
 {
   "app": "school-management-program",
-  "version": "0.10.5",
+  "version": "0.10.6",
   "channel": "beta",
   "kind": "free",
   "security": false,
   "price": 0,
   "currency": "جنيه",
   "features": [
-    "صفحة جدول رئيسية منظمة ببوكسات متساوية للمعالج والجاهزية والاستثناءات والطباعة",
-    "أدوات الجدول داخل أقسام تفتح عند الضغط فقط دون حذف أي وظيفة",
-    "العرض الافتراضي يفتح أول فصل له حصص وتوضيح الفصل الفارغ"
+    "ضغط شاشة إعدادات الشبكة وكل الشاشات لتقليل السكرول دون إخفاء بيانات",
+    "نقل أو تبديل حصة يدويًا بالسحب أو الاختيار مع كشف تعارض المعلم والفصل والمكان والتوافر وتثبيت المنقولة",
+    "إنشاء بديل جدول مختلف فعليًا مع حفظ السابق ونسبة الاختلاف والجودة والرجوع إليه"
   ],
   "featureId": null,
   "featureCode": null,
   "featureName": "",
   "targetDeviceCodes": [],
   "entitledDeviceCodes": [],
-  "packageUrl": "https://github.com/haythamaboemish-web/wasla-school-updates/releases/download/v0.10.5-beta/school-update-0.10.5-beta.zip",
-  "releasedAt": "2026-12-25T21:29:51.467Z",
+  "packageUrl": "https://github.com/haythamaboemish-web/wasla-school-updates/releases/download/v0.10.6-beta/school-update-0.10.6-beta.zip",
+  "releasedAt": "2026-12-25T21:34:55.993Z",
   "files": [
     {
       "path": "config/integrity-manifest.json",
-      "sha256": "f75f6a8d7a7d5f4289ea12f075968a3a5af5dfcc82a5ff8b462ca2e4f057d7ff",
+      "sha256": "03e0a4703b79a23c4150c76eba88e49ba2af8c841a72e7127e862e15bcf33aa9",
       "size": 5992
     },
     {
@@ -31,7 +31,7 @@
     },
     {
       "path": "package.json",
-      "sha256": "da07e9a5884d367cda54cbe345fcec4e70a37ce367f13c046a619f5bceb07f34",
+      "sha256": "16fde177fddf0ec10759407ba615b16657f557f23d0bf258ae9024fce10c19a5",
       "size": 1337
     },
     {
@@ -186,8 +186,8 @@
     },
     {
       "path": "src/timetable.js",
-      "sha256": "d06375364510aa136410173dd6797560a8646f6f5b18d2621dfda5c9f87f918d",
-      "size": 237083
+      "sha256": "055c9beb538dadbf5f18796a985412bbbccace88148b6670e8823e06232fdb3e",
+      "size": 252571
     },
     {
       "path": "src/update.js",
@@ -201,8 +201,8 @@
     },
     {
       "path": "src/views.js",
-      "sha256": "df483358136a6117506f809e0a33d3b463374fabb16d9d5694efb3358b9aca3a",
-      "size": 79663
+      "sha256": "1eae807b331f0993f62851aafcd7ce5043559f7307c60edad480faabe875b937",
+      "size": 83638
     },
     {
       "path": "src/xlsx.js",
@@ -215,5 +215,5 @@
       "size": 4776
     }
   ],
-  "signature": "DPpKfsnIEEgm3grDKZoQZk8wRPuM9J4hM1R5VU-PQGvvunvnXg1AAmZy_EbjgmNdTnTiBRfgry0AGC7J2UReBw"
+  "signature": "9NjPZVXC3nLVSPh2S9y3BhVA1v6Z5XvM44pwEI9M16ha-IfNWRLoFZG0eUEmcp9m4sQYcLtEU4RNtTsl8A8KBQ"
 }
