@@ -1,28 +1,26 @@
 {
   "app": "school-management-program",
-  "version": "0.10.2",
+  "version": "0.10.3",
   "channel": "beta",
-  "kind": "paid",
+  "kind": "free",
   "security": false,
-  "price": 1500,
+  "price": 0,
   "currency": "جنيه",
   "features": [
-    "ميزة مدفوعة تجريبية لاختبار السعر والتوكن المنفصل",
-    "تبقى الميزة مقفولة حتى إدخال توكنها 30 رقمًا، والبرنامج الأساسي يعمل عاديًا"
+    "إصلاح لصق توكن 30 رقمًا بالشرطات أو المسافات أو الأرقام العربية",
+    "قبول رابط خادم التحديثات بالرابط الأساسي أو المنتهي بـ catalog.json"
   ],
-  "featureId": "trial-paid-feature",
-  "featureCode": 9001,
-  "featureName": "ميزة مدفوعة تجريبية",
-  "targetDeviceCodes": [
-    "E8KS-MVWZ-28H9-VQ3Z"
-  ],
+  "featureId": null,
+  "featureCode": null,
+  "featureName": "",
+  "targetDeviceCodes": [],
   "entitledDeviceCodes": [],
-  "packageUrl": "https://github.com/haythamaboemish-web/wasla-school-updates/releases/download/v0.10.2-beta/school-update-0.10.2-beta.zip",
-  "releasedAt": "2026-12-25T20:00:14.680Z",
+  "packageUrl": "https://github.com/haythamaboemish-web/wasla-school-updates/releases/download/v0.10.3-beta/school-update-0.10.3-beta.zip",
+  "releasedAt": "2026-12-25T20:47:54.186Z",
   "files": [
     {
       "path": "config/integrity-manifest.json",
-      "sha256": "bc46bb71af2a115816f864b96984ee72d651ecac006dfe6defde878e531a7710",
+      "sha256": "4a66dd0b12eb72319704e91f5243eb5abae8d251dfe228ca173506f6f6b81f9c",
       "size": 5992
     },
     {
@@ -32,8 +30,8 @@
     },
     {
       "path": "package.json",
-      "sha256": "1acd115950ff03b2a45c06e55904e52b5d6183e09d699f3f6dce80ace50a33d0",
-      "size": 1265
+      "sha256": "942f2841c05cd1abf59c282dc551e1571f43f512abaed52c9f7d30ace8be059f",
+      "size": 1301
     },
     {
       "path": "README.md",
@@ -62,8 +60,8 @@
     },
     {
       "path": "src/app.js",
-      "sha256": "389ad7cefb858105e3a69d003c8eb484c016e9d21f0c209c717a0643096d7d1a",
-      "size": 113255
+      "sha256": "6ea73ae0f739636edb3f544138244cf7742182bd4bc81dc45c51a667820579cd",
+      "size": 113183
     },
     {
       "path": "src/auth.js",
@@ -192,8 +190,8 @@
     },
     {
       "path": "src/update.js",
-      "sha256": "93310cc902f641fc49373d5f516428c1ce61502c7789fc10aba6ec7962c1caeb",
-      "size": 26295
+      "sha256": "c3333b44ca7e60ceed4060dba0ce281a77906b822da8dcb20174f9ba8366b11f",
+      "size": 27009
     },
     {
       "path": "src/util.js",
@@ -216,5 +214,5 @@
       "size": 4776
     }
   ],
-  "signature": "2lh-2w7rJ3PW9b9GoNvlXTlNN4pCBloDpOBgfHd19U5WGFijDJlXDKCG9WeOYvVOMjwANOCXe-ZMFegSQJA8Bg"
+  "signature": "wmSpUiJXNpw5VqALZsOlz8JhtGCgnZJoKyF1pYPfYqAaMoArQCYt6VGvfbSAAtbf5VnERAxR9slpXibOJ69XAw"
 }
