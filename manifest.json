@@ -1,26 +1,29 @@
 {
   "app": "school-management-program",
-  "version": "0.10.3",
+  "version": "0.10.4",
   "channel": "beta",
   "kind": "free",
   "security": false,
   "price": 0,
   "currency": "جنيه",
   "features": [
-    "إصلاح لصق توكن 30 رقمًا بالشرطات أو المسافات أو الأرقام العربية",
-    "قبول رابط خادم التحديثات بالرابط الأساسي أو المنتهي بـ catalog.json"
+    "تنظيم خطوات وحقول ربط المعلم بالمادة والفصول",
+    "فلاتر فصول حسب المرحلة والصف مع بقاء الاختيار وملخصه",
+    "رسائل إنشاء جدول واضحة بالمشكلة والحل وفتح أول فصل له حصص",
+    "إخفاء رقم تنويع النتيجة في إعدادات متقدمة وتلخيص نقص الحصص مجمعًا",
+    "تجهيز تجربة المرحلة الابتدائية فقط ببيانات تجريبية مميزة قابلة للحذف"
   ],
   "featureId": null,
   "featureCode": null,
   "featureName": "",
   "targetDeviceCodes": [],
   "entitledDeviceCodes": [],
-  "packageUrl": "https://github.com/haythamaboemish-web/wasla-school-updates/releases/download/v0.10.3-beta/school-update-0.10.3-beta.zip",
-  "releasedAt": "2026-12-25T20:47:54.186Z",
+  "packageUrl": "https://github.com/haythamaboemish-web/wasla-school-updates/releases/download/v0.10.4-beta/school-update-0.10.4-beta.zip",
+  "releasedAt": "2026-12-25T21:01:34.215Z",
   "files": [
     {
       "path": "config/integrity-manifest.json",
-      "sha256": "4a66dd0b12eb72319704e91f5243eb5abae8d251dfe228ca173506f6f6b81f9c",
+      "sha256": "f1fb5a4443d7d11959fa4125004065b47f905e01edd555aeed0a7ebbcfab42dd",
       "size": 5992
     },
     {
@@ -30,8 +33,8 @@
     },
     {
       "path": "package.json",
-      "sha256": "942f2841c05cd1abf59c282dc551e1571f43f512abaed52c9f7d30ace8be059f",
-      "size": 1301
+      "sha256": "7a60bbc8b6cb555be9b94f72a463bb189489e2ebf24c455f06439678fc3d7ccf",
+      "size": 1337
     },
     {
       "path": "README.md",
@@ -185,8 +188,8 @@
     },
     {
       "path": "src/timetable.js",
-      "sha256": "8f297c9863c002a9dd5123171b3605461f024052be4b77dc3c471f3e9a7e12ce",
-      "size": 222036
+      "sha256": "fdb7174cfd205b049a8bf7d4a158ba14dafa61f87792f675b8c20035c5e12e7f",
+      "size": 234613
     },
     {
       "path": "src/update.js",
@@ -200,8 +203,8 @@
     },
     {
       "path": "src/views.js",
-      "sha256": "bce254485951ad271fcbd9c7b231614166f32d6739750e8d200642f4f6c96d40",
-      "size": 74853
+      "sha256": "6c4c7cd277ab6ec63bf473bca86fcc244a34f60f61089f39b178c3ada774b61f",
+      "size": 77500
     },
     {
       "path": "src/xlsx.js",
@@ -214,5 +217,5 @@
       "size": 4776
     }
   ],
-  "signature": "wmSpUiJXNpw5VqALZsOlz8JhtGCgnZJoKyF1pYPfYqAaMoArQCYt6VGvfbSAAtbf5VnERAxR9slpXibOJ69XAw"
+  "signature": "EpxfQdtJArwSzOdyCB-A-21BsW-TmYPKyjKpndK2-dcnc-hJmsbBr9Qmk8W6p4Qq8B4ZTUWZvfned5iPC6vQDA"
 }
