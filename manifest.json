@@ -1,28 +1,28 @@
 {
   "app": "school-management-program",
-  "version": "0.10.7",
+  "version": "0.10.8",
   "channel": "beta",
   "kind": "free",
   "security": false,
   "price": 0,
   "currency": "جنيه",
   "features": [
-    "واتساب مجاني بقائمة انتظار واحد واحد",
-    "Meta Cloud API رسمي بقالب معتمد وتوكن مشفر",
-    "فلاتر متأخرات وقسط مستحق ومبلغ وتأخير وأب أو أم",
-    "معاينة عدد وتكلفة وتأكيد وإيقاف واستئناف وسجل"
+    "ملف طالب واحد مقسم إلى أقسام قابلة للتعديل",
+    "تعديل أرقام الأب والأم من ملف الطالب",
+    "مصدر بيانات واحد يسمع في الإخوة والمالية والكنترول والغياب وواتساب والمستندات والتقارير والطباعة",
+    "سجل تعديلات وحماية رقم مكرر لأسرة أخرى"
   ],
   "featureId": null,
   "featureCode": null,
   "featureName": "",
   "targetDeviceCodes": [],
   "entitledDeviceCodes": [],
-  "packageUrl": "https://github.com/haythamaboemish-web/wasla-school-updates/releases/download/v0.10.7-beta/school-update-0.10.7-beta.zip",
-  "releasedAt": "2026-12-26T14:27:04.167Z",
+  "packageUrl": "https://github.com/haythamaboemish-web/wasla-school-updates/releases/download/v0.10.8-beta/school-update-0.10.8-beta.zip",
+  "releasedAt": "2026-12-26T18:58:50.045Z",
   "files": [
     {
       "path": "config/integrity-manifest.json",
-      "sha256": "291975458e00ad44d22109b74e002c3ad18320a35667caa491c9aae82995e561",
+      "sha256": "bd234c61df363431c67feac52f12b79151146bee811de937c10eafdb1b1096da",
       "size": 5992
     },
     {
@@ -32,8 +32,8 @@
     },
     {
       "path": "package.json",
-      "sha256": "a4815ec3d6d65140d272fa53ed7999248c36985693a1417921ba17c9d639c5ea",
-      "size": 1359
+      "sha256": "7696636254223a305ec4ac36e3b27b126756104564b08759bf112167fabd0629",
+      "size": 1394
     },
     {
       "path": "README.md",
@@ -157,8 +157,8 @@
     },
     {
       "path": "src/students.js",
-      "sha256": "ff0b3f1ae180682a2e531f9bf7d3335ecafc790d4af41dcf8ef6af53f9a213de",
-      "size": 139948
+      "sha256": "5984c3cf0647cea2cf346a9e3daac9bbe0d8ca4dc6f82d5a02a115c39b7f09df",
+      "size": 149494
     },
     {
       "path": "src/timetable-engine.js",
@@ -216,5 +216,5 @@
       "size": 4776
     }
   ],
-  "signature": "CsxiIM-lOmG9uhuXwOXkpV2fCChQpCXp9lvtAX-1t9h57yGZu-QAnhNsedO9LYh9VCbZqGCGb2BjVRgcdqLVDg"
+  "signature": "eWv7Yer0Dk6lHnhuggWPyRk_03x6CvTVXHvQ4igyRPVlyB7mO4e8NuV3OVsoULdmA7n-uCtauWPeoRCZmRVUCQ"
 }
