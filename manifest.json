@@ -1,27 +1,27 @@
 {
   "app": "school-management-program",
-  "version": "0.10.15",
+  "version": "0.10.16",
   "channel": "beta",
   "kind": "free",
   "security": false,
   "price": 0,
   "currency": "جنيه",
   "features": [
-    "إعادة تشغيل تلقائية بعد أي تحديث وفتح البرنامج على الإصدار الجديد",
-    "إصلاح تثبيت حزمة المنصة التعليمية من مسار عربي طويل دون توقف الخادم"
+    "إصلاح فتح مالك المنصة من الدخول السريع داخل الحزمة المحلية",
+    "بيانات تجريبية كاملة للمنصة قابلة للحذف وسحب متدرج يجسد الطلاب والأولياء"
   ],
   "featureId": null,
   "featureCode": null,
   "featureName": "",
   "targetDeviceCodes": [],
   "entitledDeviceCodes": [],
-  "packageUrl": "https://github.com/haythamaboemish-web/wasla-school-updates/releases/download/v0.10.15-beta/school-update-0.10.15-beta.zip",
-  "releasedAt": "2026-12-28T16:40:53.834Z",
+  "packageUrl": "https://github.com/haythamaboemish-web/wasla-school-updates/releases/download/v0.10.16-beta/school-update-0.10.16-beta.zip",
+  "releasedAt": "2026-12-28T19:01:57.351Z",
   "files": [
     {
       "path": "config/integrity-manifest.json",
-      "sha256": "fc731c3681deddd7389202a7999f38dabbc0f76e971773e1065cad75c624a63f",
-      "size": 6595
+      "sha256": "9c1d37ba0750ab37f5b987cfaf0a89e2b4874dc9937e9f38bc457813d4ccf1bd",
+      "size": 6749
     },
     {
       "path": "config/license-public-key.pem",
@@ -30,13 +30,13 @@
     },
     {
       "path": "package.json",
-      "sha256": "4aec47ee764f02a93d7008c8082fb562958a21308feb6675a0f6bebf5d596066",
+      "sha256": "0da528508ef950e5555018b7d1d4d48281e1ff4ecc7fd60189a7fef175b8724a",
       "size": 1739
     },
     {
       "path": "README.md",
-      "sha256": "17bf8c6fc5a986650f4934e3aa1dc0a007f4c4b5c505dd42b979eb9370bae846",
-      "size": 31070
+      "sha256": "02d3deb15a5917340f1fdcc77a73fbbacdf2a97b48b85979c850582b52c17560",
+      "size": 32219
     },
     {
       "path": "scripts/backup-now.js",
@@ -60,8 +60,8 @@
     },
     {
       "path": "src/app.js",
-      "sha256": "5df0fe9d5e5f40daf0482daa3c33c0211561a4c646ddf7c8cf92b6d0982859d3",
-      "size": 133101
+      "sha256": "289042986425476b7f07c0837bf7ebf7c155f5eeaa506e067651f98b8069e064",
+      "size": 134339
     },
     {
       "path": "src/auth.js",
@@ -144,14 +144,19 @@
       "size": 6448
     },
     {
+      "path": "src/platform-demo.js",
+      "sha256": "57d9acd36149893ec0106325d64bc7d8bf86818e7e0aab4b09f95e20664047e9",
+      "size": 9317
+    },
+    {
       "path": "src/platform-sync.js",
-      "sha256": "9eecf7a4f82e0f98d60ab5db3398bb0b895e6be2b5d3cb90fac236f26e6004b3",
-      "size": 20900
+      "sha256": "12911cdedef9d3ad193dd4624e649c940c2634ecdc8be2d151e75161b4ebf1ae",
+      "size": 25113
     },
     {
       "path": "src/platform.js",
-      "sha256": "86f7b7ecea026eddb4e27ec40b05d712c9dca72b37bc0b03395fb4f5f38d17ce",
-      "size": 44939
+      "sha256": "5fe6c7077b00835ee07ae6b7c4b89cec3199a7347072c5af5ccc9d8a1e15b3e3",
+      "size": 52283
     },
     {
       "path": "src/pricing.js",
@@ -234,5 +239,5 @@
       "size": 4776
     }
   ],
-  "signature": "5ZHup6WOmsdAMjyFTfWGpA3hvkmGXX4GpNy37hEEfRtVO2l0hOkjyKzzU8VLr3MzWI72PNMV63S_q3ms-GPZDA"
+  "signature": "FFrnICaMK_Tc_QYiV_3nXkW4KHZiuNdXwBUJI0PCYlcxRbyCUVwPXu-dZHAcgRGDppHl9TDBC8bEK4xxwXNsBA"
 }
