@@ -1,30 +1,28 @@
 {
   "app": "school-management-program",
-  "version": "0.10.9",
+  "version": "0.10.13",
   "channel": "beta",
   "kind": "free",
   "security": false,
   "price": 0,
   "currency": "جنيه",
   "features": [
-    "بحث طالب واضح أعلى مستلمي رسائل أولياء الأمور بالاسم والكود ورقم ولي الأمر",
-    "مراجعة شاملة للمسارات والأزرار والصلاحيات ودورات العمل وإصلاح الأعطال",
-    "تحسينات واجهة وألوان كمبيوتر وموبايل وتقليل فيض الشاشات",
-    "تقارير وطباعة وتصدير Excel وحفظ PDF من المعاينة",
-    "تقرير تحويل للشؤون القانونية للمتأخرين في السداد بخطاب قابل للتعديل وسجل متابعة"
+    "إصلاح تشغيل حزمة المنصة التعليمية 1.0.0 محليًا: ضغط gzip ومسارات /_next و/api وبيانات WASLA_OFFLINE_DATA_DIR",
+    "شريط وضع محلي ثابت داخل المنصة ومنفذ محلي حر تلقائيًا",
+    "تثبيت حزمة wasla-edu 1.0.0 من مجلد offline-bundle وفتحها داخل البرنامج بلا iframe"
   ],
   "featureId": null,
   "featureCode": null,
   "featureName": "",
   "targetDeviceCodes": [],
   "entitledDeviceCodes": [],
-  "packageUrl": "https://github.com/haythamaboemish-web/wasla-school-updates/releases/download/v0.10.9-beta/school-update-0.10.9-beta.zip",
-  "releasedAt": "2026-12-26T19:43:21.170Z",
+  "packageUrl": "https://github.com/haythamaboemish-web/wasla-school-updates/releases/download/v0.10.13-beta/school-update-0.10.13-beta.zip",
+  "releasedAt": "2026-12-28T15:24:48.566Z",
   "files": [
     {
       "path": "config/integrity-manifest.json",
-      "sha256": "0dbf05d097ddbb2a55ed5bef4d81d0771d4a13865024320d7aa05182b55f1701",
-      "size": 6141
+      "sha256": "29efcffcd0ce3e90211ae8ad01a2e48f9eb598a36d0e13e4898c44dda637ea6f",
+      "size": 6447
     },
     {
       "path": "config/license-public-key.pem",
@@ -33,13 +31,13 @@
     },
     {
       "path": "package.json",
-      "sha256": "0f15c53d92357ded0a22a46d3b753d813257225f9e5d3108832c906444ef4472",
-      "size": 1600
+      "sha256": "c56ea5042e04370efd4c2b1c5d2d3204fcd9bc39aa26fa926dbd7d263e6af9f9",
+      "size": 1711
     },
     {
       "path": "README.md",
-      "sha256": "66988b2b0ea06e902847d2e4196b891f0bd664632fc9b2eeff688a351c6c48cd",
-      "size": 29406
+      "sha256": "08ee14ed3e4d99861e98749446620828a316944fa63b4f6417861fae0bcd5470",
+      "size": 29777
     },
     {
       "path": "scripts/backup-now.js",
@@ -53,18 +51,18 @@
     },
     {
       "path": "scripts/setup.js",
-      "sha256": "76e20e1d400beea80a58c9aae171f9ae0d418406ca3843d995936fa604c30fed",
-      "size": 4695
+      "sha256": "5187cef81db202b2873e66719680206971f23c939eff39cbe2f4c607e3f3a37a",
+      "size": 3726
     },
     {
       "path": "server.js",
-      "sha256": "6968ad0657c63aa15733ce31f6390c45d56302f074d65ec83349fc49eaaad23b",
-      "size": 1460
+      "sha256": "c2ab3903cbfbbfc2becaa90bf0f4a64c0346cbd6bb002cdc55e0a38250c381ae",
+      "size": 2699
     },
     {
       "path": "src/app.js",
-      "sha256": "80a3fe725468e8438ee21f07a54facf5919db4b8221fd264ee85ec8c4e024c3b",
-      "size": 114857
+      "sha256": "9d1ce6ad00cf0c8629f21fd2b3553a46eb587229e6e898c2444712ee37a1e04e",
+      "size": 131466
     },
     {
       "path": "src/auth.js",
@@ -78,13 +76,13 @@
     },
     {
       "path": "src/control.js",
-      "sha256": "4642b2fcdbdad41f6c3e1eb3d42a646f6fe631397cd6241caecc3929baa22df0",
-      "size": 167255
+      "sha256": "38477eb2f3aef986e88d9693945301b950e51173da5de774ba506af982f82562",
+      "size": 258009
     },
     {
       "path": "src/db.js",
-      "sha256": "305d92d1e97cc5fe79bc3c87d085f2e0692a2b8faab6c50d0c783e37b003a7b2",
-      "size": 13517
+      "sha256": "63eefbb0c2da15d3140cab7bfc27ccfb9aa515d115bb82b22f8a65a4de5b7127",
+      "size": 14183
     },
     {
       "path": "src/demo-license.js",
@@ -133,23 +131,33 @@
     },
     {
       "path": "src/license.js",
-      "sha256": "08184cc1c0325173d79a881766c3d0f2153d279df765acc914ea447f1033ff27",
-      "size": 37249
+      "sha256": "f678a1785d4751b97c23d1687eaba393f88c9236ebbcb3f1a6f3f9e74cab9c57",
+      "size": 50121
     },
     {
       "path": "src/messages.js",
-      "sha256": "060dc3b9268e0716b642c5e80c110341d5829160a002535d37166e8634036f15",
-      "size": 73142
+      "sha256": "997e52f5397458992af221f7004e8e624472a99cfa39ec19507a298f1a58f9bc",
+      "size": 74440
     },
     {
       "path": "src/permissions.js",
-      "sha256": "6bbbbabcc773cf29a9e444d504bd5e45278d7a7b4e76cd40e550a418cf7fa198",
-      "size": 5988
+      "sha256": "48299d8de6a8b0eabfd6bc0e9684db40c3c464c44af9334cb95097f3d4b1d7e0",
+      "size": 6448
+    },
+    {
+      "path": "src/platform-sync.js",
+      "sha256": "9eecf7a4f82e0f98d60ab5db3398bb0b895e6be2b5d3cb90fac236f26e6004b3",
+      "size": 20900
+    },
+    {
+      "path": "src/platform.js",
+      "sha256": "d3cc1dda009b261a2c0da89965e88f8c587956fc3fa830f10a91b9bf5b707b80",
+      "size": 44117
     },
     {
       "path": "src/pricing.js",
-      "sha256": "7278ed0187d5fa9d614133e313e08b51b40d08dcd522165765e4ddf04acbd1a4",
-      "size": 3754
+      "sha256": "f2663e8f5585fc9ef24726f1db206ad89706dc927fa9a142df19b38cec3857da",
+      "size": 4004
     },
     {
       "path": "src/print.js",
@@ -163,8 +171,8 @@
     },
     {
       "path": "src/students.js",
-      "sha256": "cab71c814937d70ac2c5409473354c26547716596e3f2ca9a3da6cb353343ba3",
-      "size": 151519
+      "sha256": "9e094f30b3a3aaba8fb0ec42bf5ff4fe74ae139b34098d76e05ebc58a98ffa5f",
+      "size": 189038
     },
     {
       "path": "src/timetable-engine.js",
@@ -193,8 +201,8 @@
     },
     {
       "path": "src/timetable.js",
-      "sha256": "7990c9af01a26d1ee89e52807e15e9b1c086cbe48863b0f01d2c934a3d3eb8bf",
-      "size": 254784
+      "sha256": "679c8eb98961f681779d83c42165d856eece9ad3997d2c9cd202f41f9e168bf8",
+      "size": 254854
     },
     {
       "path": "src/update.js",
@@ -208,8 +216,8 @@
     },
     {
       "path": "src/views.js",
-      "sha256": "eaf01cc1eef7ddc123bb2f8ff1aa5dd9833bf9a6e55338427eaef1079bb97734",
-      "size": 87183
+      "sha256": "aa7887a631d2922bb2e121b671afb39178ac973b195464b5b8116c5588589714",
+      "size": 99432
     },
     {
       "path": "src/xlsx.js",
@@ -222,5 +230,5 @@
       "size": 4776
     }
   ],
-  "signature": "Wl2TUk5nrRGYMciL5qxwc8Y0Ij1eY3MTC-bzonvG1Inae6XoZyfkiQzEZTD76Az7SJAb0Ni7aXo-p1pxZYsZAg"
+  "signature": "u1AibL-rWCb7Z3DXflNq-4y3zjERdLBiMZx_nsFcRbB3DIWLgCaFsa4jcj9LWOLid0irBoROuNG-4oXOvTmVCQ"
 }
