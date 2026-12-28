@@ -1,28 +1,27 @@
 {
   "app": "school-management-program",
-  "version": "0.10.13",
+  "version": "0.10.15",
   "channel": "beta",
   "kind": "free",
   "security": false,
   "price": 0,
   "currency": "جنيه",
   "features": [
-    "إصلاح تشغيل حزمة المنصة التعليمية 1.0.0 محليًا: ضغط gzip ومسارات /_next و/api وبيانات WASLA_OFFLINE_DATA_DIR",
-    "شريط وضع محلي ثابت داخل المنصة ومنفذ محلي حر تلقائيًا",
-    "تثبيت حزمة wasla-edu 1.0.0 من مجلد offline-bundle وفتحها داخل البرنامج بلا iframe"
+    "إعادة تشغيل تلقائية بعد أي تحديث وفتح البرنامج على الإصدار الجديد",
+    "إصلاح تثبيت حزمة المنصة التعليمية من مسار عربي طويل دون توقف الخادم"
   ],
   "featureId": null,
   "featureCode": null,
   "featureName": "",
   "targetDeviceCodes": [],
   "entitledDeviceCodes": [],
-  "packageUrl": "https://github.com/haythamaboemish-web/wasla-school-updates/releases/download/v0.10.13-beta/school-update-0.10.13-beta.zip",
-  "releasedAt": "2026-12-28T15:24:48.566Z",
+  "packageUrl": "https://github.com/haythamaboemish-web/wasla-school-updates/releases/download/v0.10.15-beta/school-update-0.10.15-beta.zip",
+  "releasedAt": "2026-12-28T16:40:53.834Z",
   "files": [
     {
       "path": "config/integrity-manifest.json",
-      "sha256": "29efcffcd0ce3e90211ae8ad01a2e48f9eb598a36d0e13e4898c44dda637ea6f",
-      "size": 6447
+      "sha256": "fc731c3681deddd7389202a7999f38dabbc0f76e971773e1065cad75c624a63f",
+      "size": 6595
     },
     {
       "path": "config/license-public-key.pem",
@@ -31,13 +30,13 @@
     },
     {
       "path": "package.json",
-      "sha256": "c56ea5042e04370efd4c2b1c5d2d3204fcd9bc39aa26fa926dbd7d263e6af9f9",
-      "size": 1711
+      "sha256": "4aec47ee764f02a93d7008c8082fb562958a21308feb6675a0f6bebf5d596066",
+      "size": 1739
     },
     {
       "path": "README.md",
-      "sha256": "08ee14ed3e4d99861e98749446620828a316944fa63b4f6417861fae0bcd5470",
-      "size": 29777
+      "sha256": "17bf8c6fc5a986650f4934e3aa1dc0a007f4c4b5c505dd42b979eb9370bae846",
+      "size": 31070
     },
     {
       "path": "scripts/backup-now.js",
@@ -56,13 +55,13 @@
     },
     {
       "path": "server.js",
-      "sha256": "c2ab3903cbfbbfc2becaa90bf0f4a64c0346cbd6bb002cdc55e0a38250c381ae",
-      "size": 2699
+      "sha256": "66281a74021551a093d1d3476f0e722c222f15f5b5481059aa1cc7fce04e5285",
+      "size": 2934
     },
     {
       "path": "src/app.js",
-      "sha256": "9d1ce6ad00cf0c8629f21fd2b3553a46eb587229e6e898c2444712ee37a1e04e",
-      "size": 131466
+      "sha256": "5df0fe9d5e5f40daf0482daa3c33c0211561a4c646ddf7c8cf92b6d0982859d3",
+      "size": 133101
     },
     {
       "path": "src/auth.js",
@@ -151,8 +150,8 @@
     },
     {
       "path": "src/platform.js",
-      "sha256": "d3cc1dda009b261a2c0da89965e88f8c587956fc3fa830f10a91b9bf5b707b80",
-      "size": 44117
+      "sha256": "86f7b7ecea026eddb4e27ec40b05d712c9dca72b37bc0b03395fb4f5f38d17ce",
+      "size": 44939
     },
     {
       "path": "src/pricing.js",
@@ -168,6 +167,11 @@
       "path": "src/qr.js",
       "sha256": "d0e9dabdc9be2671d712da92279288ed8b198a51a26aaa0b3caa5c3e32b5520d",
       "size": 7390
+    },
+    {
+      "path": "src/restart.js",
+      "sha256": "f64ab8a89e18c6337738c5183c278d8bd15bbbc19e888ac754f1e3981050c495",
+      "size": 8254
     },
     {
       "path": "src/students.js",
@@ -230,5 +234,5 @@
       "size": 4776
     }
   ],
-  "signature": "u1AibL-rWCb7Z3DXflNq-4y3zjERdLBiMZx_nsFcRbB3DIWLgCaFsa4jcj9LWOLid0irBoROuNG-4oXOvTmVCQ"
+  "signature": "5ZHup6WOmsdAMjyFTfWGpA3hvkmGXX4GpNy37hEEfRtVO2l0hOkjyKzzU8VLr3MzWI72PNMV63S_q3ms-GPZDA"
 }
