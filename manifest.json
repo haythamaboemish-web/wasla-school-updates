@@ -1,26 +1,26 @@
 {
   "app": "school-management-program",
-  "version": "0.10.16",
+  "version": "0.10.17",
   "channel": "beta",
   "kind": "free",
   "security": false,
   "price": 0,
   "currency": "جنيه",
   "features": [
-    "إصلاح فتح مالك المنصة من الدخول السريع داخل الحزمة المحلية",
-    "بيانات تجريبية كاملة للمنصة قابلة للحذف وسحب متدرج يجسد الطلاب والأولياء"
+    "تخفيف فتح المنصة التعليمية المحلية وتنقلها",
+    "أصول واجهة مخزنة مضغوطة وتسخين خادم الحزمة"
   ],
   "featureId": null,
   "featureCode": null,
   "featureName": "",
   "targetDeviceCodes": [],
   "entitledDeviceCodes": [],
-  "packageUrl": "https://github.com/haythamaboemish-web/wasla-school-updates/releases/download/v0.10.16-beta/school-update-0.10.16-beta.zip",
-  "releasedAt": "2026-12-28T19:01:57.351Z",
+  "packageUrl": "https://github.com/haythamaboemish-web/wasla-school-updates/releases/download/v0.10.17-beta/school-update-0.10.17-beta.zip",
+  "releasedAt": "2026-12-29T20:04:18.239Z",
   "files": [
     {
       "path": "config/integrity-manifest.json",
-      "sha256": "9c1d37ba0750ab37f5b987cfaf0a89e2b4874dc9937e9f38bc457813d4ccf1bd",
+      "sha256": "7cac0b22fb3636f34cc6e9d99e5dc72d392eb4a81003592b6009cd150711e362",
       "size": 6749
     },
     {
@@ -30,13 +30,13 @@
     },
     {
       "path": "package.json",
-      "sha256": "0da528508ef950e5555018b7d1d4d48281e1ff4ecc7fd60189a7fef175b8724a",
+      "sha256": "0dee65ffca56dd03d92e044f8765130dec0e09397e53812c1da646b6aa60e06a",
       "size": 1739
     },
     {
       "path": "README.md",
-      "sha256": "02d3deb15a5917340f1fdcc77a73fbbacdf2a97b48b85979c850582b52c17560",
-      "size": 32219
+      "sha256": "acbcd5ccba408e2c6d6995d6a57dfe106b9ba941d3d079852b05792cc0a0e496",
+      "size": 33228
     },
     {
       "path": "scripts/backup-now.js",
@@ -90,8 +90,8 @@
     },
     {
       "path": "src/device.js",
-      "sha256": "1d9f2deb4028a0ac72b678ea6abf26f1b9f76e533218a8744468fa11882c654b",
-      "size": 4841
+      "sha256": "efa784af44cd16550822315989b3425c139acbb865f171dbfc9348c5187a87e1",
+      "size": 5377
     },
     {
       "path": "src/docstorage.js",
@@ -130,8 +130,8 @@
     },
     {
       "path": "src/license.js",
-      "sha256": "f678a1785d4751b97c23d1687eaba393f88c9236ebbcb3f1a6f3f9e74cab9c57",
-      "size": 50121
+      "sha256": "ca17094eafdb757fcadfbe8af30065bb3c3ec0fd5dd67186efc7f3c04c5b18ef",
+      "size": 50280
     },
     {
       "path": "src/messages.js",
@@ -155,8 +155,8 @@
     },
     {
       "path": "src/platform.js",
-      "sha256": "5fe6c7077b00835ee07ae6b7c4b89cec3199a7347072c5af5ccc9d8a1e15b3e3",
-      "size": 52283
+      "sha256": "c54be7f9b5ff7811b452d34ed64ac8d95fea6a76d0d1ce6e57f3a6430e01d69e",
+      "size": 56737
     },
     {
       "path": "src/pricing.js",
@@ -239,5 +239,5 @@
       "size": 4776
     }
   ],
-  "signature": "FFrnICaMK_Tc_QYiV_3nXkW4KHZiuNdXwBUJI0PCYlcxRbyCUVwPXu-dZHAcgRGDppHl9TDBC8bEK4xxwXNsBA"
+  "signature": "R2FEcygbVdVFYtUZeMVhag6XMQGrmg2sPep1o5o-PtmClCSWK9Tc3Xwt1bVIL4mc8yqw4vCdfWZZ1OTwH8WPAA"
 }

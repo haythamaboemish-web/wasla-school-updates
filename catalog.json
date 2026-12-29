@@ -1,7 +1,250 @@
 {
   "app": "school-management-program",
-  "generatedAt": "2026-12-28T19:01:57.395Z",
+  "generatedAt": "2026-12-29T20:04:18.451Z",
   "releases": [
+    {
+      "app": "school-management-program",
+      "version": "0.10.17",
+      "channel": "beta",
+      "kind": "free",
+      "security": false,
+      "price": 0,
+      "currency": "جنيه",
+      "features": [
+        "تخفيف فتح المنصة التعليمية المحلية وتنقلها",
+        "أصول واجهة مخزنة مضغوطة وتسخين خادم الحزمة"
+      ],
+      "featureId": null,
+      "featureCode": null,
+      "featureName": "",
+      "targetDeviceCodes": [],
+      "entitledDeviceCodes": [],
+      "packageUrl": "https://github.com/haythamaboemish-web/wasla-school-updates/releases/download/v0.10.17-beta/school-update-0.10.17-beta.zip",
+      "releasedAt": "2026-12-29T20:04:18.239Z",
+      "files": [
+        {
+          "path": "config/integrity-manifest.json",
+          "sha256": "7cac0b22fb3636f34cc6e9d99e5dc72d392eb4a81003592b6009cd150711e362",
+          "size": 6749
+        },
+        {
+          "path": "config/license-public-key.pem",
+          "sha256": "f561b95a0daad47a90c059553c11bf8afbffd96be64c2872b2e3dbbc4c472b19",
+          "size": 113
+        },
+        {
+          "path": "package.json",
+          "sha256": "0dee65ffca56dd03d92e044f8765130dec0e09397e53812c1da646b6aa60e06a",
+          "size": 1739
+        },
+        {
+          "path": "README.md",
+          "sha256": "acbcd5ccba408e2c6d6995d6a57dfe106b9ba941d3d079852b05792cc0a0e496",
+          "size": 33228
+        },
+        {
+          "path": "scripts/backup-now.js",
+          "sha256": "3ee2fd521f3e077aacfd370eb37c21f72391e8bee8f9bc340b5c53f25d31536f",
+          "size": 716
+        },
+        {
+          "path": "scripts/reset-demo.js",
+          "sha256": "4db38efdd0b93a66b8fc6a03d5eef3af1bc7876984d0309dec340bd47524f7a6",
+          "size": 1899
+        },
+        {
+          "path": "scripts/setup.js",
+          "sha256": "5187cef81db202b2873e66719680206971f23c939eff39cbe2f4c607e3f3a37a",
+          "size": 3726
+        },
+        {
+          "path": "server.js",
+          "sha256": "66281a74021551a093d1d3476f0e722c222f15f5b5481059aa1cc7fce04e5285",
+          "size": 2934
+        },
+        {
+          "path": "src/app.js",
+          "sha256": "289042986425476b7f07c0837bf7ebf7c155f5eeaa506e067651f98b8069e064",
+          "size": 134339
+        },
+        {
+          "path": "src/auth.js",
+          "sha256": "f60d0c6d49ba5c4093017cb9d34065e3b71f5458c999a0ce30dfc4fd08460753",
+          "size": 3505
+        },
+        {
+          "path": "src/backup.js",
+          "sha256": "d51b3e8c1fc4f36ae866ba6548480f6df5bb36cf8004ebaf81a4be39844d34cb",
+          "size": 16992
+        },
+        {
+          "path": "src/control.js",
+          "sha256": "38477eb2f3aef986e88d9693945301b950e51173da5de774ba506af982f82562",
+          "size": 258009
+        },
+        {
+          "path": "src/db.js",
+          "sha256": "63eefbb0c2da15d3140cab7bfc27ccfb9aa515d115bb82b22f8a65a4de5b7127",
+          "size": 14183
+        },
+        {
+          "path": "src/demo-license.js",
+          "sha256": "a1656a76581108efc88292c1d548893c9aec6afc76014aa1c3c9928fd44da196",
+          "size": 578
+        },
+        {
+          "path": "src/device.js",
+          "sha256": "efa784af44cd16550822315989b3425c139acbb865f171dbfc9348c5187a87e1",
+          "size": 5377
+        },
+        {
+          "path": "src/docstorage.js",
+          "sha256": "32acc489bdda34cd1fffc2abd22df7356adf7f4a798abc40542a7b3f8d027d55",
+          "size": 20698
+        },
+        {
+          "path": "src/exports.js",
+          "sha256": "ab77d783761ef744290c0fc9b417dd99a722f74f94942cfd9083b0e081777fa3",
+          "size": 14930
+        },
+        {
+          "path": "src/features.js",
+          "sha256": "05519cdce8372b920ed20ffeab472a66d94aafdb243c03f59f89f5d3f28e3ac4",
+          "size": 11731
+        },
+        {
+          "path": "src/finance.js",
+          "sha256": "080b867574ac541fcc745fbb8e3423dec64f7452858b86329936b5ba50ffbf31",
+          "size": 232498
+        },
+        {
+          "path": "src/identity.js",
+          "sha256": "44ba27b94f7d50764b40f375546f085a1d8a9112511c01eae00096e14f1ac84d",
+          "size": 6485
+        },
+        {
+          "path": "src/integration.js",
+          "sha256": "74e4dea5c441da89307e00681f0d79aadf27dfbea24a23f26337fb420c115fcf",
+          "size": 49212
+        },
+        {
+          "path": "src/integrity.js",
+          "sha256": "9814784e6b0255bf2f58e151c485ac91265c31dbe4f6986005e15ee56f30b03c",
+          "size": 5480
+        },
+        {
+          "path": "src/license.js",
+          "sha256": "ca17094eafdb757fcadfbe8af30065bb3c3ec0fd5dd67186efc7f3c04c5b18ef",
+          "size": 50280
+        },
+        {
+          "path": "src/messages.js",
+          "sha256": "997e52f5397458992af221f7004e8e624472a99cfa39ec19507a298f1a58f9bc",
+          "size": 74440
+        },
+        {
+          "path": "src/permissions.js",
+          "sha256": "48299d8de6a8b0eabfd6bc0e9684db40c3c464c44af9334cb95097f3d4b1d7e0",
+          "size": 6448
+        },
+        {
+          "path": "src/platform-demo.js",
+          "sha256": "57d9acd36149893ec0106325d64bc7d8bf86818e7e0aab4b09f95e20664047e9",
+          "size": 9317
+        },
+        {
+          "path": "src/platform-sync.js",
+          "sha256": "12911cdedef9d3ad193dd4624e649c940c2634ecdc8be2d151e75161b4ebf1ae",
+          "size": 25113
+        },
+        {
+          "path": "src/platform.js",
+          "sha256": "c54be7f9b5ff7811b452d34ed64ac8d95fea6a76d0d1ce6e57f3a6430e01d69e",
+          "size": 56737
+        },
+        {
+          "path": "src/pricing.js",
+          "sha256": "f2663e8f5585fc9ef24726f1db206ad89706dc927fa9a142df19b38cec3857da",
+          "size": 4004
+        },
+        {
+          "path": "src/print.js",
+          "sha256": "d2dcbe1391402e7bb9c940e23b1452458b150e872fb458be415197df0bbf3830",
+          "size": 24454
+        },
+        {
+          "path": "src/qr.js",
+          "sha256": "d0e9dabdc9be2671d712da92279288ed8b198a51a26aaa0b3caa5c3e32b5520d",
+          "size": 7390
+        },
+        {
+          "path": "src/restart.js",
+          "sha256": "f64ab8a89e18c6337738c5183c278d8bd15bbbc19e888ac754f1e3981050c495",
+          "size": 8254
+        },
+        {
+          "path": "src/students.js",
+          "sha256": "9e094f30b3a3aaba8fb0ec42bf5ff4fe74ae139b34098d76e05ebc58a98ffa5f",
+          "size": 189038
+        },
+        {
+          "path": "src/timetable-engine.js",
+          "sha256": "ff509e576c83d57dc040776f2c938cb7a461dc7a5513cdfbc60937d77025ad9c",
+          "size": 66833
+        },
+        {
+          "path": "src/timetable-exceptions.js",
+          "sha256": "bd98de2dd3492ab72686156d1ec2ad0c7163f08f5ac458ed4bd0a55feffe51a7",
+          "size": 36043
+        },
+        {
+          "path": "src/timetable-queue.js",
+          "sha256": "9c64a159fe0df640b720d8f8b92e084683e0afa88379e8cbe0ba4e28e62cf975",
+          "size": 2300
+        },
+        {
+          "path": "src/timetable-registry.json",
+          "sha256": "97274e15be54470628f9cf78fd37943475f3336068941afaad2058bb92238949",
+          "size": 16371
+        },
+        {
+          "path": "src/timetable-worker.js",
+          "sha256": "945cc9f89dbb5a3d2a6c3da807583238b596788634ebd076303ca215ba6fbadf",
+          "size": 539
+        },
+        {
+          "path": "src/timetable.js",
+          "sha256": "679c8eb98961f681779d83c42165d856eece9ad3997d2c9cd202f41f9e168bf8",
+          "size": 254854
+        },
+        {
+          "path": "src/update.js",
+          "sha256": "c3333b44ca7e60ceed4060dba0ce281a77906b822da8dcb20174f9ba8366b11f",
+          "size": 27009
+        },
+        {
+          "path": "src/util.js",
+          "sha256": "ec7bcd68b6fe92e90691a4f4ada9dcaaed0e1198c1ce2732ad1bfe751de7e9f6",
+          "size": 3506
+        },
+        {
+          "path": "src/views.js",
+          "sha256": "aa7887a631d2922bb2e121b671afb39178ac973b195464b5b8116c5588589714",
+          "size": 99432
+        },
+        {
+          "path": "src/xlsx.js",
+          "sha256": "b0020e50b3b8c328175098254fbc92a6cd3a38f99abcac415f9e571d7fcaf4bf",
+          "size": 25541
+        },
+        {
+          "path": "src/zipstore.js",
+          "sha256": "6ffe41adb505ff79741637809f3399691eeff72b941e970ca614766d692812bb",
+          "size": 4776
+        }
+      ],
+      "signature": "R2FEcygbVdVFYtUZeMVhag6XMQGrmg2sPep1o5o-PtmClCSWK9Tc3Xwt1bVIL4mc8yqw4vCdfWZZ1OTwH8WPAA"
+    },
     {
       "app": "school-management-program",
       "version": "0.10.16",
@@ -3384,5 +3627,5 @@
       "signature": "XbsywyB0z_BO2mEwPxKYdIQOgXgqIZ9rEbVdLWU7NOJgbRMRsSSwcRS9N7a15aP374yhQEafWK68qY6eFJ55AA"
     }
   ],
-  "signature": "6C-IE9k49EioRmSpI4pBfPgJIbO4-8lEOBvsIgq0S-5ceWzDIEd_LdIAUlFJ4N3jC-Gdjeegrj3sRI_pH5eYCg"
+  "signature": "qny2K4fXs1XdA368BHriQBeEZt46Pq6feG3jRAE_l456oH0DbO3_PCPWL0YPUWlL9vgQB65EPdd5gEQjmZMnAQ"
 }
