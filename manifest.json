@@ -1,27 +1,29 @@
 {
   "app": "school-management-program",
-  "version": "0.10.17",
+  "version": "0.10.19",
   "channel": "beta",
   "kind": "free",
   "security": false,
   "price": 0,
   "currency": "جنيه",
   "features": [
+    "واجهة عربية وإنجليزية كاملة بمبدل لغة",
+    "تذكّرني وحفظ تسجيل الدخول على الجهاز",
     "تخفيف فتح المنصة التعليمية المحلية وتنقلها",
-    "أصول واجهة مخزنة مضغوطة وتسخين خادم الحزمة"
+    "ظهور حضور المنصة المسحوب في كشوف الغياب المحلية"
   ],
   "featureId": null,
   "featureCode": null,
   "featureName": "",
   "targetDeviceCodes": [],
   "entitledDeviceCodes": [],
-  "packageUrl": "https://github.com/haythamaboemish-web/wasla-school-updates/releases/download/v0.10.17-beta/school-update-0.10.17-beta.zip",
-  "releasedAt": "2026-12-29T20:04:18.239Z",
+  "packageUrl": "https://github.com/haythamaboemish-web/wasla-school-updates/releases/download/v0.10.19-beta/school-update-0.10.19-beta.zip",
+  "releasedAt": "2027-01-01T16:52:04.268Z",
   "files": [
     {
       "path": "config/integrity-manifest.json",
-      "sha256": "7cac0b22fb3636f34cc6e9d99e5dc72d392eb4a81003592b6009cd150711e362",
-      "size": 6749
+      "sha256": "3ff52808c25338eb7a62c278e50bb5c97b76b43ce9444b2122a90759a5eab65c",
+      "size": 7047
     },
     {
       "path": "config/license-public-key.pem",
@@ -30,8 +32,8 @@
     },
     {
       "path": "package.json",
-      "sha256": "0dee65ffca56dd03d92e044f8765130dec0e09397e53812c1da646b6aa60e06a",
-      "size": 1739
+      "sha256": "6f573fc9f431c7603c3e200f9a73fe54109e98e027e1e731de5b1abaaaa7d91d",
+      "size": 1757
     },
     {
       "path": "README.md",
@@ -60,13 +62,13 @@
     },
     {
       "path": "src/app.js",
-      "sha256": "289042986425476b7f07c0837bf7ebf7c155f5eeaa506e067651f98b8069e064",
-      "size": 134339
+      "sha256": "d9be1e8be71d5fda87511f8023d1bd8a230173008bf7aa1800b02cf6827b6a32",
+      "size": 136738
     },
     {
       "path": "src/auth.js",
-      "sha256": "f60d0c6d49ba5c4093017cb9d34065e3b71f5458c999a0ce30dfc4fd08460753",
-      "size": 3505
+      "sha256": "2a2f6d71475085ac1c11a777541e131df49a2c5f22920f467c1039531cf0e778",
+      "size": 3617
     },
     {
       "path": "src/backup.js",
@@ -75,8 +77,8 @@
     },
     {
       "path": "src/control.js",
-      "sha256": "38477eb2f3aef986e88d9693945301b950e51173da5de774ba506af982f82562",
-      "size": 258009
+      "sha256": "64fe1ee875c6e8ba971b15e146e17e7b12ae18412a38cee41e82a04f3b9b93f4",
+      "size": 258262
     },
     {
       "path": "src/db.js",
@@ -110,8 +112,18 @@
     },
     {
       "path": "src/finance.js",
-      "sha256": "080b867574ac541fcc745fbb8e3423dec64f7452858b86329936b5ba50ffbf31",
-      "size": 232498
+      "sha256": "54ba4c9979fa9f856427d46818f7b40f99f5bded716fbd753c8574b87b993849",
+      "size": 235035
+    },
+    {
+      "path": "src/i18n-en.json",
+      "sha256": "6e73330efa3a9243f2013f6c0e2d90ba11b4c005442269c870726afff961eb03",
+      "size": 432317
+    },
+    {
+      "path": "src/i18n.js",
+      "sha256": "84db3344d3ff423c5092eea226831cee83c01319ae1a88f2ed624bb69d94dc53",
+      "size": 7177
     },
     {
       "path": "src/identity.js",
@@ -135,8 +147,8 @@
     },
     {
       "path": "src/messages.js",
-      "sha256": "997e52f5397458992af221f7004e8e624472a99cfa39ec19507a298f1a58f9bc",
-      "size": 74440
+      "sha256": "baeb5641c4c846fbda71e6fcb953621573b2b187934cc6b268ad3cdd848120da",
+      "size": 76801
     },
     {
       "path": "src/permissions.js",
@@ -150,13 +162,13 @@
     },
     {
       "path": "src/platform-sync.js",
-      "sha256": "12911cdedef9d3ad193dd4624e649c940c2634ecdc8be2d151e75161b4ebf1ae",
-      "size": 25113
+      "sha256": "49cbeef1ad14990f4221a5af023203170887728000dd5f9f2bf919b772759589",
+      "size": 29295
     },
     {
       "path": "src/platform.js",
-      "sha256": "c54be7f9b5ff7811b452d34ed64ac8d95fea6a76d0d1ce6e57f3a6430e01d69e",
-      "size": 56737
+      "sha256": "4a462b2c0ddb030b51db1afc08b60bfab39cd8f68bfa591dc0561504accb2429",
+      "size": 56627
     },
     {
       "path": "src/pricing.js",
@@ -165,8 +177,8 @@
     },
     {
       "path": "src/print.js",
-      "sha256": "d2dcbe1391402e7bb9c940e23b1452458b150e872fb458be415197df0bbf3830",
-      "size": 24454
+      "sha256": "25ecc747fa11ea8e22c3ca58ab5ada448a3d8c065210b3dc002b429500e5c45a",
+      "size": 24529
     },
     {
       "path": "src/qr.js",
@@ -180,8 +192,8 @@
     },
     {
       "path": "src/students.js",
-      "sha256": "9e094f30b3a3aaba8fb0ec42bf5ff4fe74ae139b34098d76e05ebc58a98ffa5f",
-      "size": 189038
+      "sha256": "b75b69319ac4e0170115db65ca9bcea4eab40af668ad67e5528a67a8c70cc51f",
+      "size": 189208
     },
     {
       "path": "src/timetable-engine.js",
@@ -210,8 +222,8 @@
     },
     {
       "path": "src/timetable.js",
-      "sha256": "679c8eb98961f681779d83c42165d856eece9ad3997d2c9cd202f41f9e168bf8",
-      "size": 254854
+      "sha256": "e9156c220a865703ef4ca9ad92fac59ed145eb7bdd1fdcd5496aa66d23fa592b",
+      "size": 255074
     },
     {
       "path": "src/update.js",
@@ -220,18 +232,18 @@
     },
     {
       "path": "src/util.js",
-      "sha256": "ec7bcd68b6fe92e90691a4f4ada9dcaaed0e1198c1ce2732ad1bfe751de7e9f6",
-      "size": 3506
+      "sha256": "f2be470ce85591effe2e789dc3a38f8186d3adcff0f93fbebfd88512103e9c36",
+      "size": 3584
     },
     {
       "path": "src/views.js",
-      "sha256": "aa7887a631d2922bb2e121b671afb39178ac973b195464b5b8116c5588589714",
-      "size": 99432
+      "sha256": "8934b97cc1e7c284f0b762e86f0f3e7dd60ac0cc09d4c02fee24f65bca7d9f8b",
+      "size": 101099
     },
     {
       "path": "src/xlsx.js",
-      "sha256": "b0020e50b3b8c328175098254fbc92a6cd3a38f99abcac415f9e571d7fcaf4bf",
-      "size": 25541
+      "sha256": "e9ea890a9edcb3ec839c1c13f63b1ce1fa60f5e389530adc7a655b29fe4e35b4",
+      "size": 26281
     },
     {
       "path": "src/zipstore.js",
@@ -239,5 +251,5 @@
       "size": 4776
     }
   ],
-  "signature": "R2FEcygbVdVFYtUZeMVhag6XMQGrmg2sPep1o5o-PtmClCSWK9Tc3Xwt1bVIL4mc8yqw4vCdfWZZ1OTwH8WPAA"
+  "signature": "RWiHPvPJ2CQesiwc6isCF_jALfsd_HswbDSHhUxodusRv3nHJ8egm3Iag_JWfjfoVkXsYHFpCsh9SqIRmzt1Dw"
 }
